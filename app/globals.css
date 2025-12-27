@@ -1,0 +1,171 @@
+@import url("https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Poppins:wght@300;400;500;600;700&family=Permanent+Marker&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 240 10% 3.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 3.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 3.9%;
+    --primary: 346.8 77.2% 49.8%;
+    --primary-foreground: 355.7 100% 97.3%;
+    --secondary: 240 4.8% 95.9%;
+    --secondary-foreground: 240 5.9% 10%;
+    --muted: 240 4.8% 95.9%;
+    --muted-foreground: 240 3.8% 46.1%;
+    --accent: 240 4.8% 95.9%;
+    --accent-foreground: 240 5.9% 10%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 240 5.9% 90%;
+    --input: 240 5.9% 90%;
+    --ring: 346.8 77.2% 49.8%;
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    --background: 20 14.3% 4.1%;
+    --foreground: 0 0% 95%;
+    --card: 24 9.8% 10%;
+    --card-foreground: 0 0% 95%;
+    --popover: 0 0% 9%;
+    --popover-foreground: 0 0% 95%;
+    --primary: 346.8 77.2% 49.8%;
+    --primary-foreground: 355.7 100% 97.3%;
+    --secondary: 240 3.7% 15.9%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 0 0% 15%;
+    --muted-foreground: 240 5% 64.9%;
+    --accent: 12 6.5% 15.1%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 85.7% 97.3%;
+    --border: 240 3.7% 15.9%;
+    --input: 240 3.7% 15.9%;
+    --ring: 346.8 77.2% 49.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Poppins", sans-serif;
+  }
+  .font-display {
+    font-family: "Abril Fatface", serif;
+  }
+  .font-marker {
+    font-family: "Permanent Marker", cursive;
+  }
+  .font-nautical {
+    font-family: "Abril Fatface", serif;
+    letter-spacing: 0.05em;
+  }
+}
+
+/* Modern pastel colors */
+.text-sky {
+  color: #8bd3e6;
+}
+.text-lavender {
+  color: #b8a9df;
+}
+.text-mint {
+  color: #a9dfb8;
+}
+.text-coral {
+  color: #ff9a8b;
+}
+.text-peach {
+  color: #ffd4b8;
+}
+
+.bg-sky {
+  background-color: #8bd3e6;
+}
+.bg-lavender {
+  background-color: #b8a9df;
+}
+.bg-mint {
+  background-color: #a9dfb8;
+}
+.bg-coral {
+  background-color: #ff9a8b;
+}
+.bg-peach {
+  background-color: #ffd4b8;
+}
+
+.bg-sky-100 {
+  background-color: rgba(139, 211, 230, 0.1);
+}
+.bg-lavender-100 {
+  background-color: rgba(184, 169, 223, 0.1);
+}
+.bg-mint-100 {
+  background-color: rgba(169, 223, 184, 0.1);
+}
+.bg-coral-100 {
+  background-color: rgba(255, 154, 139, 0.1);
+}
+.bg-peach-100 {
+  background-color: rgba(255, 212, 184, 0.1);
+}
+
+.bg-lavender-900 {
+  background-color: #2d2a4a;
+}
+.bg-coral-900 {
+  background-color: #4a2d2a;
+}
+.bg-mint-900 {
+  background-color: #2a4a2d;
+}
+
+.border-sky {
+  border-color: #8bd3e6;
+}
+.border-lavender {
+  border-color: #b8a9df;
+}
+.border-mint {
+  border-color: #a9dfb8;
+}
+.border-coral {
+  border-color: #ff9a8b;
+}
+.border-peach {
+  border-color: #ffd4b8;
+}
+
+/* Noise overlay */
+.noise-overlay {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(to bottom, #8bd3e6, #b8a9df);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(to bottom, #8bd3e6, #a9dfb8);
+}
